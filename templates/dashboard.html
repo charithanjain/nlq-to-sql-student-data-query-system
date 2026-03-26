@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+  <head>
+    <title>MCE Hassan Dashboard</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: rgba(228, 228, 228, 0.197);
+        color: rgb(0, 0, 0);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        text-align: center;
+        background: rgb(255, 255, 255);
+        padding: 50px;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+      }
+
+      h1 {
+        margin-bottom: 10px;
+        font-size: 36px;
+      }
+
+      p {
+        margin-bottom: 30px;
+        font-size: 16px;
+        color: #4a4a4a;
+      }
+
+      .btn {
+        display: inline-block;
+        margin: 10px;
+        padding: 12px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      .crud {
+        background: #28a745;
+        color: white;
+      }
+
+      .nlq {
+        background: #007bff;
+        color: white;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🎓 MCE Hassan Dashboard</h1>
+      <p>Manage student records and query data effortlessly</p>
+
+      <a href="/crud" class="btn crud">📋 Manage Student Data</a>
+      <a href="/nlq" class="btn nlq">💬 Ask Student Details</a>
+    </div>
+  </body>
+</html>

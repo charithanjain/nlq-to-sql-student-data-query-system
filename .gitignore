@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Database (if local)
+*.db
+test.db
+
+# IDE / editor files
+.vscode/
+*.swp
+*.sublime-project
+*.sublime-workspace
+.idea/
+
+# Logs
+*.log
+
+# MacOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Node / frontend builds (if any)
+node_modules/
+dist/
+
+# Ignore any other sensitive keys
+config.cpython*
+db.cpython*
+llm.cpython*

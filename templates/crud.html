@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Admission Register</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        background: #f4f6f8;
+        padding: 20px;
+      }
+
+      h2 {
+        text-align: center;
+      }
+
+      .container {
+        width: 90%;
+        margin: auto;
+      }
+
+      .form-container {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+      }
+
+      input {
+        padding: 8px;
+        margin: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        width: 250px;
+      }
+
+      button {
+        padding: 8px 12px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: 500;
+      }
+
+      .add-btn {
+        background: #28a745;
+        color: white;
+        margin: 15px;
+        font-weight: 600;
+      }
+      .edit-btn {
+        background: #3d3c3aa4;
+        font-weight: 600;
+        color: #ffffff;
+      }
+      .delete-btn {
+        background: #dc3545;
+        color: white;
+        font-weight: 600;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+      }
+
+      th,
+      td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-align: center;
+      }
+
+      .modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        text-align: center;
+      }
+
+      .modal-content {
+        background: white;
+        padding: 20px;
+        width: 400px;
+        margin: 10% auto;
+        border-radius: 10px;
+      }
+
+      .update-btn {
+        background-color: #28a745;
+        color: white;
+        font-weight: 500;
+        margin: 10px;
+      }
+
+      .cancel-btn {
+        background-color: #7c837e;
+        color: #ffffff;
+        font-weight: 500;
+        margin: 10px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h2>Admission Register</h2>
+
+    <div class="container">
+      <!-- ADD FORM -->
+      <div class="form-container">
+        <div class="form-inputs">
+          <input id="name" placeholder="Name" />
+          <input id="usn" placeholder="USN" />
+          <input id="branch" placeholder="Branch" />
+          <input id="year" type="number" placeholder="Year" />
+          <input id="section" placeholder="Section" />
+          <input id="phone" placeholder="Phone" />
+          <input id="address" placeholder="Address" />
+        </div>
+
+        <button class="add-btn" onclick="add()">Add Student</button>
+      </div>
+
+      <!-- TABLE -->
+      <table id="table">
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <!-- EDIT MODAL -->
+    <div id="editModal" class="modal">
+      <div class="modal-content">
+        <h3>Edit Student</h3>
+
+        <input id="edit_name" placeholder="Name" />
+        <input id="edit_usn" placeholder="USN" />
+        <input id="edit_branch" placeholder="Branch" />
+        <input id="edit_year" type="number" placeholder="Year" />
+        <input id="edit_section" placeholder="Section" />
+        <input id="edit_phone" placeholder="Phone" />
+        <input id="edit_address" placeholder="Address" />
+
+        <br /><br />
+        <button class="update-btn" onclick="updateStudent()">Update</button>
+        <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+      </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>

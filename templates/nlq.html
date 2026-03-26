@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Query System</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+      }
+
+      h2 {
+        text-align: center;
+        color: #333;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .input-group {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      input {
+        flex: 1;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      button {
+        padding: 10px 16px;
+        border: none;
+        background: #007bff;
+        color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: 0.2s;
+        font-weight: 600;
+      }
+
+      button:hover {
+        background: #0056b3;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin-top: 10px;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      th {
+        background-color: #333;
+        color: white;
+        padding: 10px;
+      }
+
+      td {
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+      }
+
+      tr:hover {
+        background-color: #f1f1f1;
+      }
+
+      .empty {
+        text-align: center;
+        color: gray;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Ask in Natural Language</h2>
+
+      <div class="input-group">
+        <input id="q" placeholder="e.g. Show students in CSE branch" />
+        <button onclick="ask()">Ask</button>
+      </div>
+
+      <div id="result"></div>
+    </div>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>
